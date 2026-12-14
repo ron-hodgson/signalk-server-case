@@ -18,7 +18,7 @@ Stack envelope: 103 x 69 x 53.5 mm. Case: 125 x 110 x 63 mm (+2.5 mm lid),
 Installed with the Ethernet / 4x USB end at the **bottom**, lid facing out.
 
 - **Bottom end:** Ethernet + USB opening
-- **Left side:** connector panel: NMEA 2000 (15.75 mm), power (10.5 mm),
+- **Left side:** connector panel: NMEA 2000 (15.75 mm), power (11.5 mm),
   2x NMEA 0183 (15.75 mm), SD card extension (20.5 mm)
 - **Right side:** intake vents; **lid:** exhaust vents over the stack
 - **Base:** slotted M2.5 holes for the NVMe Base standoffs; 4 wall-mount flanges

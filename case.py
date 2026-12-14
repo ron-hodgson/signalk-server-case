@@ -26,7 +26,7 @@ R = 4.0             # outer corner radius
 # x measured from the TOP end of the case; z from the outside bottom.
 LEFT_HOLES = [
     ("NMEA2000",   15.75, 24.0, 45.0),   # upper row, near the top
-    ("Power",      10.5,  50.0, 45.0),   # upper row, beside NMEA 2000
+    ("Power",      11.5,  50.0, 45.0),   # upper row, beside NMEA 2000
     ("NMEA0183_1", 15.75, 24.0, 19.0),   # lower row
     ("NMEA0183_2", 15.75, 52.0, 19.0),   # lower row
     ("SDCard",     20.5,  84.0, None),   # None -> vertically centred
