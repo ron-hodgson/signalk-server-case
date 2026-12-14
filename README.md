@@ -23,7 +23,7 @@ Installed with the Ethernet / 4x USB end at the **bottom**, lid facing out.
 - **Right side:** intake vents; **lid:** exhaust vents over the stack
 - **Base:** slotted M2.5 holes for the NVMe Base standoffs; 4 wall-mount flanges
   (4.5 mm slotted holes for M4 / #8 screws)
-- **Lid:** 4x countersunk M3 screws into M3 heat-set inserts (4.0 mm x 8 mm)
+- **Lid:** 4x countersunk M3 screws into M3 heat-set inserts (see Hardware)
 
 ## Files
 
@@ -41,6 +41,15 @@ exec(open("/path/to/case.py").read())
 ```
 
 (`OUT_DIR` in `case.py` sets where exports are written.)
+
+## Hardware
+
+| Qty | Part | Notes |
+|---|---|---|
+| 4 | M3 x 8 mm countersunk socket screw, stainless (DIN 7991) | Lid to body. 3.4 mm clearance hole, 90° countersink 6.4 mm dia x 1.5 mm deep in a 2.5 mm lid. ISO 10642 heads (6.7 mm) sit ~0.15 mm proud. M3 x 10 mm also fits. |
+| 4 | M3 heat-set insert, 4-6 mm long, for a 4.0 mm hole | Corner posts: 4.0 mm dia x 9 mm deep holes. Install at ~240-250 °C. |
+| 4 | M2.5 screw, length to suit standoffs | Up through the slotted floor holes into the NVMe Base standoffs (5.5 mm counterbores underneath). |
+| 4 | M4 or #8 stainless screw + washer | Wall mounting through the 4.5 mm slotted flange holes. |
 
 ## Printing
 
