@@ -168,7 +168,11 @@ if App.GuiUp:
 
 if EXPORT:
     lp = lid.copy(); lp.rotate(V(0, 0, 0), V(1, 0, 0), 180)
-    for name, s in (("case_body", body), ("case_lid", lp)):
+    # Test strip: left-wall connector panel only, laid flat (outer face down)
+    ts = body.common(Part.makeBox(IN_L, W, BODY_H - FLOOR - 4, V(W, OUT_W - W, FLOOR)))
+    ts.rotate(V(0, 0, 0), V(1, 0, 0), 90)
+    ts.translate(V(0, 0, -ts.BoundBox.ZMin))
+    for name, s in (("case_body", body), ("case_lid", lp), ("test_strip_left_wall", ts)):
         Mesh.Mesh(s.tessellate(0.05)).write(OUT_DIR + name + ".stl")
         s.exportStep(OUT_DIR + name + ".step")
     doc.saveAs(OUT_DIR + "signalk_case.FCStd")

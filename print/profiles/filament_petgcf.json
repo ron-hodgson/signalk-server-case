@@ -1,0 +1,11 @@
+{
+  "type": "filament",
+  "name": "PETG-CF Case @AD5M",
+  "inherits": "Flashforge PETG-CF",
+  "from": "User",
+  "nozzle_temperature": ["245"],
+  "nozzle_temperature_initial_layer": ["245"],
+  "textured_plate_temp": ["60"],
+  "textured_plate_temp_initial_layer": ["60"],
+  "compatible_printers": []
+}
