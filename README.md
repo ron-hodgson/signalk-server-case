@@ -6,6 +6,10 @@
 - Pimoroni NVMe Base (mounted underneath, 6.5 mm standoffs, short SSD)
 - OpenMarine MacArthur HAT with power module and IMU (19.9 mm standoffs)
 
+| Connector panel (left side) | Vents and wall-mount flanges |
+|---|---|
+| ![Left-side connector panel](images/case_left.png) | ![Isometric view](images/case_iso.png) |
+
 Stack envelope: 103 x 69 x 53.5 mm. Case: 125 x 110 x 63 mm (+2.5 mm lid),
 153 mm long including wall-mount flanges.
 
@@ -48,3 +52,7 @@ a test strip of the left wall is worthwhile first.
 
 Pi mounting-hole positions are estimated (ports protrude 2 mm, Pi centred in 69 mm width);
 the floor holes are slotted +/-3 mm to allow for this.
+
+## License
+
+[MIT](LICENSE)
